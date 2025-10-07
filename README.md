@@ -3,8 +3,10 @@
 ## 📖 Descripción
 Este proyecto permite intentar recuperar una billetera Ethereum perdida cuando solo recuerdas 11 de las 12 palabras de una frase semilla BIP39.
 
-El script prueba automáticamente todas las palabras posibles y todas las posiciones, validando solo las combinaciones reales según el estándar BIP39.
+El script ```recover_mnemonic_offline.js``` prueba automáticamente todas las palabras posibles y todas las posiciones, validando solo las combinaciones reales según el estándar BIP39.
 No se conecta a Internet, y no expone tus semillas a ningún servicio remoto.
+
+El script ```check_balances.js``` rastrea a partir de las combinaciones reales si alguna contiene balance en ETH usando la libreria **ethers.js** (requiere acceso a internet y una API KEY valida en **[Infura.io](https://developer.metamask.io/)**)
 
 ## 🚀 Uso rápido
 ### Instalar dependencias:

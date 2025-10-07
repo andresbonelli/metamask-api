@@ -1,3 +1,6 @@
 /node_modules
 .env
 .DS_Store
+palabras.txt
+posible_wallets.json
+/old

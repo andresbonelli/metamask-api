@@ -3,11 +3,20 @@ import { ethers } from "ethers";
 import * as bip39 from "bip39";
 import fs from "fs";
 
-// === ⚙️ CONFIGURA TUS DATOS AQUÍ ===
-const knownWords = [
-  "word1", "word2", "word3", "word4", "word5", "word6",
-  "word7", "word8", "word9", "word10", "word11"
-];
+// === 1️⃣ Leer las 11 palabras desde un archivo ===
+const content = fs.readFileSync('./palabras.txt', 'utf8')
+  .replace(/\r/g, ' ')
+  .replace(/\n/g, ' ')
+  .trim();
+
+const knownWords = content.split(/\s+/); // separa por espacio o salto de línea
+
+if (knownWords.length !== 11) {
+  console.error(`❌ Debes tener exactamente 11 palabras en "palabras.txt" (hay ${knownWords.length}).`);
+  process.exit(1);
+}
+
+console.log(`📖 Palabras cargadas: ${knownWords.join(' ')}`);
 
 // === NO MODIFICAR DE AQUÍ EN ADELANTE ===
 const wordlist = bip39.wordlists.english;

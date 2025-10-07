@@ -37,24 +37,27 @@ https://etherscan.io — sólo las direcciones, nunca las frases completas.
 
 ## 🛠 Requisitos
 - Node.js 18 o superior
-- Paquetes: ethers, bip39, fs
+- Paquetes: ethers, bip39, fs, dotenv
 ## 🚀 Uso rápido
 ### Instalar dependencias:
 
 ```bash
-npm install ethers bip39
+npm install
 ```
 ### Editar tus 11 palabras conocidas en la parte superior de recover-mnemonic-offline.js.
 
-### Ejecutar el script:
+### Ejecutar el script para generar las combinaciones mnemonicas validas:
 
 ```bash
-node recover-mnemonic-offline.js
+node recover_mnemonic_offline.js
 ```
 ### Esperar a que termine y revisar el archivo:
-
-
 - posible_wallets.json
 
-Verificar las direcciones (una por una) en un explorador como
+Verificar las direcciones en un explorador como
 https://etherscan.io — sólo las direcciones, nunca las frases completas.
+
+### (Opcional) - Ejecutar el segundo Script para buscar direcciones ETH con balance (puede demorar varios minutos o incluso horas!):
+```bash
+node check_balances.js
+```

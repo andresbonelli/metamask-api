@@ -60,7 +60,7 @@ node recover_mnemonic_offline.js
 Verificar las direcciones en un explorador como
 https://etherscan.io — sólo las direcciones, nunca las frases completas.
 
-### (Opcional) - Ejecutar el segundo Script para buscar direcciones ETH con balance (puede demorar varios minutos o incluso horas!):
+### (Opcional) - Ejecutar el segundo Script para buscar direcciones ETH con balance (puede demorar varios minutos o incluso horas dependiendo el proveedor elegido, la cantidad de cuentas a buscar y la pausa entre peticiones):
 ```bash
-node check_balances.js
+node check_balances.js [provider] [cuentas] [pausa_ms]
 ```

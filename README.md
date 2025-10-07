@@ -44,7 +44,10 @@ https://etherscan.io — sólo las direcciones, nunca las frases completas.
 ```bash
 npm install
 ```
-### Editar tus 11 palabras conocidas en la parte superior de recover-mnemonic-offline.js.
+### Crear el archivo ```palabras.txt``` e ingresar las 11 palabras conocidas (una por renglon)
+```bash
+echo "palabra1 palabra2 palabra3 palabra4 palabra5 palabra6 palabra7 palabra8 palabra9 palabra10 palabra11" > palabras.txt
+```
 
 ### Ejecutar el script para generar las combinaciones mnemonicas validas:
 

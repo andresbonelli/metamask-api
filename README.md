@@ -1,3 +1,11 @@
+# Recuperación de Frase Semilla BIP39 (Offline)
+
+## 📖 Descripción
+Este proyecto permite intentar recuperar una billetera Ethereum perdida cuando solo recuerdas 11 de las 12 palabras de una frase semilla BIP39.
+
+El script prueba automáticamente todas las palabras posibles y todas las posiciones, validando solo las combinaciones reales según el estándar BIP39.
+No se conecta a Internet, y no expone tus semillas a ningún servicio remoto.
+
 ## 🚀 Uso rápido
 ### Instalar dependencias:
 
@@ -18,3 +26,13 @@ node recover-mnemonic-offline.js
 
 Verificar las direcciones (una por una) en un explorador como
 https://etherscan.io — sólo las direcciones, nunca las frases completas.
+
+## ⚠️ Advertencias
+- Ejecuta el script offline (sin conexión a Internet) para máxima seguridad.
+- Nunca compartas tus frases semilla.
+- El script solo genera direcciones públicas y no transmite ni guarda tus fondos.
+- Si identificas tu dirección correcta, podrás importar esa frase en tu billetera (Metamask, Ledger, etc.) y recuperar tus fondos.
+
+## 🛠 Requisitos
+- Node.js 18 o superior
+- Paquetes: ethers, bip39, fs
